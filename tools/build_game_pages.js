@@ -91,7 +91,20 @@ function jsonLd(g) {
   };
   if (g.screenshots?.length) game.screenshot = g.screenshots.map((s) => abs(s.src));
   const yt = (g.videos || []).find((v) => v.id);
-  if (yt) game.trailer = { '@type': 'VideoObject', name: `${g.title} - ${yt.title}`, embedUrl: `https://www.youtube-nocookie.com/embed/${yt.id}`, url: `https://www.youtube.com/watch?v=${yt.id}`, thumbnailUrl: abs(yt.poster) };
+  if (yt) {
+    if (!yt.uploadDate || !yt.description) {
+      throw new Error(`Missing uploadDate or description for the ${g.title} trailer (${yt.id})`);
+    }
+    game.trailer = {
+      '@type': 'VideoObject',
+      name: `${g.title} - ${yt.title}`,
+      description: yt.description,
+      uploadDate: yt.uploadDate,
+      embedUrl: `https://www.youtube-nocookie.com/embed/${yt.id}`,
+      url: `https://www.youtube.com/watch?v=${yt.id}`,
+      thumbnailUrl: abs(yt.poster),
+    };
+  }
   const page = {
     '@type': 'WebPage', '@id': `${SITE}/${g.id}/#webpage`, url: `${SITE}/${g.id}/`, name: g.title,
     isPartOf: { '@id': `${SITE}/#website` }, about: { '@id': `${SITE}/${g.id}/#game` },

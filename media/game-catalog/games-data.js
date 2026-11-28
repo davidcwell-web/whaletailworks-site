@@ -29,7 +29,11 @@ window.WTW_GAME_CATALOG = [
       {src:'img/xeno_shot_file.jpg',caption:'Species file'}
     ],
     videos: [
-      {id:'CyElBPor1bs',title:'Gameplay trailer',poster:'img/xeno_shot_hull.jpg'},
+      {
+        id:'CyElBPor1bs', title:'Gameplay trailer', poster:'img/xeno_shot_hull.jpg',
+        uploadDate:'2026-09-07T07:50:35-07:00',
+        description:'XENODEX gameplay shows first contact with an alien species, a base defense mission, and a run across the hull of an alien capital ship.'
+      },
       {id:'8JpWppoVjAU',title:'Hull Run',poster:'media/game-catalog/xenodex-hull-run-short.jpg',short:true},
       {id:'aYksZG8_XV4',title:'Base Defense',poster:'media/game-catalog/xenodex-base-defense-short.jpg',short:true}
     ],
@@ -63,7 +67,11 @@ window.WTW_GAME_CATALOG = [
       {src:'img/gw_shot_wyrm.jpg',caption:"The Old Wyrm’s terraces"}
     ],
     videos: [
-      {id:'CvNTH8N5w3M',title:'Gameplay trailer',poster:'media/greenwood-trailer.jpg'},
+      {
+        id:'CvNTH8N5w3M', title:'Gameplay trailer', poster:'media/greenwood-trailer.jpg',
+        uploadDate:'2026-09-07T07:20:13-07:00',
+        description:'Follow the guardians in The Greenwood Way through forest battles, encounters with sea creatures, snowy peaks, and conversations around the campfire.'
+      },
       {id:'FMc9mh3uJ_U',title:'Battles',poster:'media/greenwood-battles.jpg',short:true}
     ],
     privacy: 'greenwood-privacy.html'
