@@ -41,7 +41,7 @@ window.WTW_GAME_CATALOG = [
     privacy: 'xenodex/privacy.html'
   },
   {
-    id: 'greenwood', title: 'The Greenwood Way', genre: 'Story & strategy', status: 'available', ios: 'coming-soon',
+    id: 'greenwood', title: 'The Greenwood Way', genre: 'Story & strategy', status: 'available', ios: 'available', appStore: 'https://apps.apple.com/us/app/the-greenwood-way/id6824277078', appStorePrice: '$3.99 on the App Store',
     accent: '#b7d9a4', price: '$3.99', priceNote: 'One-time purchase · No ads',
     summary: 'Eight unlikely heroes. A forest worth saving. An adventure with a little mischief.',
     cover: 'media/game-catalog/greenwood-cover.webp', containCover: true,
