@@ -137,7 +137,7 @@ window.WTW_GAME_CATALOG = [
     privacy: 'last-residents-privacy.html'
   },
   {
-    id: 'wickhold', title: 'Wickhold', genre: 'Survival roguelike', status: 'available', ios: 'coming-soon',
+    id: 'wickhold', title: 'Wickhold', genre: 'Survival roguelike', status: 'available', ios: 'available', appStore: 'https://apps.apple.com/us/app/wickhold/id6829960788', appStorePrice: '$1.99 on the App Store',
     accent: '#e8b04a', price: '$1.99', priceNote: 'One-time purchase · No ads',
     store: 'https://play.google.com/store/apps/details?id=net.whaletailworks.wickhold',
     summary: 'Keep the wick burning. Scavenge the ruins, rescue survivors, and reach the next safehouse before the lamps go out.',
