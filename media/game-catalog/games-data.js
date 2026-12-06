@@ -163,5 +163,33 @@ window.WTW_GAME_CATALOG = [
       {src:'media/wickhold/wickhold-gameplay-iphone-web.mp4',title:'Gameplay in the ruins',poster:'media/wickhold/wickhold-gameplay-iphone-poster.jpg',short:true}
     ],
     privacy: 'wickhold-privacy.html'
+  },
+  {
+    id: 'tidebreak', title: 'Tidebreak: Fishing Voyage', genre: 'Story fishing adventure', status: 'coming-soon', ios: 'coming-soon',
+    accent: '#f4dfb5', price: '$1.99', priceNote: 'One-time purchase · No ads',
+    summary: 'Every generation, the sea is owed one great fish. Choose a captain, work the rods, and bring home the Tithe.',
+    cover: 'media/tidebreak/tidebreak-feature-1024x500.jpg', containCover: true,
+    coverAlt: 'Tidebreak: Fishing Voyage — a pixel-art harbor at dusk with a trawler at the pier',
+    paragraphs: [
+      'Stormbell Cove is quiet tonight, and the harbor bell should be ringing. Tidebreak is a story-driven fishing voyage: choose your captain, load the boat, sail to the grounds and fish them by hand.',
+      'Pick a depth and a bait, cast, hook the bite in time, and fight the fish to the deck. Work up to four rods at once, decide what to keep and what to release, then get home safely and bank what you caught.',
+      'Three captains, Rowan, Mira and Finn, each take their own route through five chapters and 48 story voyages, with voiced narration, animated story scenes and three endings.'
+    ],
+    features: [
+      'Premium: $1.99 once. No ads, no in-app purchases.',
+      'Plays offline. No account. Saves stay on your device.',
+      '16 illustrated lessons you can open at any time.',
+      'Three story save slots, plus practice fishing with no limit. Story voyages are paced at three a day.'
+    ],
+    screenshots: [
+      {src:'media/tidebreak/tidebreak-shot-1.jpg',caption:'A bite at Lantern Shoals'},
+      {src:'media/tidebreak/tidebreak-shot-2.jpg',caption:'Stormbell harbor'},
+      {src:'media/tidebreak/tidebreak-shot-3.jpg',caption:'Sonar and chart'},
+      {src:'media/tidebreak/tidebreak-shot-4.jpg',caption:'Under way'}
+    ],
+    videos: [
+      {src:'media/tidebreak/tidebreak-opening-web-9x16.mp4',title:'The opening',poster:'media/tidebreak/tidebreak-opening-poster.jpg',short:true}
+    ],
+    privacy: 'tidebreak-privacy.html'
   }
 ];
