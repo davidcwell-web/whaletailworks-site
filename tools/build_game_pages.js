@@ -199,6 +199,7 @@ ${heroes}
 ${shots}
 ${vids}
 <section><h2>More from Whale Tail Works</h2><ul class="more">${others}</ul></section>
+${g.pixelpicked ? `<p class="listed"><a href="${esc(g.pixelpicked.url)}" target="_blank" rel="noopener"><img src="https://api.pixelpicked.com/api/badges/${esc(g.pixelpicked.id)}/live.png?theme=dark" width="250" height="54" alt="Approved on PixelPicked" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></p>` : ''}
 </main>
 <footer><p><a href="../${esc(g.privacy)}">${esc(g.title)} privacy policy</a> · <a href="mailto:support@whaletailworks.net">support@whaletailworks.net</a> · <a href="../">whaletailworks.net</a></p><p>© Whale Tail Works LLC</p></footer>
 </body>

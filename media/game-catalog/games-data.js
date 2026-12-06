@@ -9,6 +9,7 @@ window.WTW_GAME_CATALOG = [
     summary: 'Defend Earth, uncover alien species, and discover who is running the count.',
     cover: 'img/xeno_hero.jpg', coverAlt: 'XENODEX — a lone observer beneath an alien craft',
     store: 'https://play.google.com/store/apps/details?id=net.whaletailworks.xenodex',
+    pixelpicked: {id: '6CI43Hzn0J5', url: 'https://pixelpicked.com/game/6CI43Hzn0J5/xenodex-ufo-command'},
     paragraphs: [
       'Earth is being counted. Command A.E.G.I.S. field agents, catalogue 18 alien species across 13 worlds, defend your base, and uncover who — or what — is running the count.'
     ],
@@ -47,6 +48,7 @@ window.WTW_GAME_CATALOG = [
     cover: 'media/game-catalog/greenwood-cover.webp', containCover: true,
     coverAlt: 'The Greenwood Way — its carved emerald banner among forest, sea and mountains',
     store: 'https://play.google.com/store/apps/details?id=net.whaletailworks.greenwood',
+    pixelpicked: {id: '26QQczsNLmv', url: 'https://pixelpicked.com/game/26QQczsNLmv/the-greenwood-way'},
     paragraphs: [
       'Eight unlikely heroes, one dying forest, and a very opinionated toad. Isometric battles with real verticality, telegraphed enemies, campfire banter — and a villain who only wanted to be remembered.',
       'Three acts across wildland, drowned sea and frozen peaks · a storm that buries the board while you fight · mercy you can choose, and an ending that remembers every time you did.',
@@ -81,6 +83,7 @@ window.WTW_GAME_CATALOG = [
     accent: '#99e0e8', price: 'Free',
     priceNote: 'Optional $1.99: remove ads + play offline',
     store: 'https://play.google.com/store/apps/details?id=net.whaletailworks.reefcurrents',
+    pixelpicked: {id: 'Rn4nmdp6EhE', url: 'https://pixelpicked.com/game/Rn4nmdp6EhE/reef-currents'},
     summary: 'Turn the stones, guide the water, and bring a quiet corner of the ocean to life.',
     cover: 'media/game-catalog/reef-cover.webp',
     coverAlt: 'Reef Currents — a manta ray gliding over a sunlit coral garden',
@@ -110,6 +113,7 @@ window.WTW_GAME_CATALOG = [
     accent: '#9fc0dc', price: '$3.99',
     priceNote: 'One-time purchase · No ads',
     store: 'https://play.google.com/store/apps/details?id=net.whaletailworks.lastresidents',
+    pixelpicked: {id: '3RCWn1KJPmy', url: 'https://pixelpicked.com/game/3RCWn1KJPmy/the-last-residents'},
     summary: 'You came to pick up your girlfriend. The lights are on. Nobody answers.',
     cover: 'media/game-catalog/last-residents-cover.webp',
     coverAlt: 'The Last Residents — a house on a hill above a lit town, rain at every window',

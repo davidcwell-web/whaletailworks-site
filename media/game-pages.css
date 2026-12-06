@@ -48,3 +48,4 @@ footer p+p{margin-top:6px}
 @media (max-width:720px){.hero{grid-template-columns:1fr}}
 .video video{max-height:70vh;width:auto;margin:0 auto;background:#000}
 .shots img{max-height:60vh;width:100%;object-fit:contain;background:#0a1420}
+.listed{margin:28px 0 0}.listed img{display:block;max-width:100%;height:auto;border-radius:10px}
