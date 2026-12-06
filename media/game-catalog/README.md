@@ -25,8 +25,11 @@ Edit `media/game-catalog/games-data.js`. Add one object to the array with:
 
 Rows, popups and availability counts are generated from this one array. No build
 step is needed. When changing these files, update their cache version in the
-three `index.html` links. Keep the small `noscript` fallback in `index.html`
-accurate too.
+three `index.html` links. Then run `node tools/build_game_pages.js`: it
+rebuilds the game pages, `sitemap.xml` and the `noscript` game list in
+`index.html` (the block between the `GAMES-NOSCRIPT` markers; do not edit it
+by hand). The three counts in the filter buttons are static fallbacks; the
+script overwrites them, but keep them equal to the number of games.
 
 Game details support direct links such as `#game-greenwood`. Close, Escape,
 backdrop click and browser Back dismiss the popup. Focus and page position return
