@@ -21,13 +21,11 @@ window.WTW_GAME_CATALOG = [
       'Premium: $2.99 USD once — no ads, ever.'
     ],
     screenshots: [
-      {src:'img/xeno_shot_globe.jpg',caption:'Orbital command'},
-      {src:'img/xeno_shot_hull.jpg',caption:'Hull Run'},
-      {src:'img/xeno_shot_trench.jpg',caption:'Crossfire Alley'},
-      {src:'img/xeno_shot_stalker.jpg',caption:'Dead Still'},
-      {src:'img/xeno_shot_lattice.jpg',caption:'Common Ground'},
-      {src:'img/xeno_shot_dex.jpg',caption:'The dossier'},
-      {src:'img/xeno_shot_file.jpg',caption:'Species file'}
+      {src:'media/kit-2026-12/xenodex/img-01-species-file.jpg',caption:'Species file'},
+      {src:'media/kit-2026-12/xenodex/img-02-command-globe.jpg',caption:'Command globe'},
+      {src:'media/kit-2026-12/xenodex/img-03-beam-break.jpg',caption:'Operation Beam Break'},
+      {src:'media/kit-2026-12/xenodex/img-04-site-9-siege.jpg',caption:'Site 9 siege'},
+      {src:'media/kit-2026-12/xenodex/img-05-hangar.jpg',caption:'The hangar'}
     ],
     videos: [
       {
@@ -36,7 +34,9 @@ window.WTW_GAME_CATALOG = [
         description:'XENODEX gameplay shows first contact with an alien species, a base defense mission, and a run across the hull of an alien capital ship.'
       },
       {id:'8JpWppoVjAU',title:'Hull Run',poster:'media/game-catalog/xenodex-hull-run-short.jpg',short:true},
-      {id:'aYksZG8_XV4',title:'Base Defense',poster:'media/game-catalog/xenodex-base-defense-short.jpg',short:true}
+      {id:'aYksZG8_XV4',title:'Base Defense',poster:'media/game-catalog/xenodex-base-defense-short.jpg',short:true},
+      {src:'media/kit-2026-12/xenodex/xd-02-beam-break.mp4',title:'Operation Beam Break',poster:'media/kit-2026-12/xenodex/xd-02-beam-break.jpg',short:true},
+      {src:'media/kit-2026-12/xenodex/xd-03-site-9-siege.mp4',title:'Site 9 siege',poster:'media/kit-2026-12/xenodex/xd-03-site-9-siege.jpg',short:true}
     ],
     preview: {src:'media/gameplay-loop.mp4',poster:'img/xeno_shot_hull.jpg'},
     privacy: 'xenodex/privacy.html'
@@ -62,11 +62,11 @@ window.WTW_GAME_CATALOG = [
       {src:'img/gw_torvald.png',name:'Torvald'},{src:'img/gw_pip.png',name:'Pip'}
     ],
     screenshots: [
-      {src:'media/greenwood-trailer.jpg',caption:'Choose your next move'},
-      {src:'img/gw_shot_camp.jpg',caption:'Camp in the Emberdeep'},
-      {src:'img/gw_shot_cut.jpg',caption:'The company before Nocturne'},
-      {src:'img/gw_shot_sea.jpg',caption:'The Sundered Sea'},
-      {src:'img/gw_shot_wyrm.jpg',caption:"The Old Wyrm’s terraces"}
+      {src:'media/kit-2026-12/greenwood-way/img-01-torvald.jpg',caption:'Torvald'},
+      {src:'media/kit-2026-12/greenwood-way/img-02-emberdeep-mines.jpg',caption:'The Emberdeep Mines'},
+      {src:'media/kit-2026-12/greenwood-way/img-03-wisp-light.jpg',caption:'Wisp Light'},
+      {src:'media/kit-2026-12/greenwood-way/img-04-under-the-old-oak.jpg',caption:'Under the Old Oak'},
+      {src:'media/kit-2026-12/greenwood-way/img-05-the-dire-pack.jpg',caption:'The dire pack'}
     ],
     videos: [
       {
@@ -74,7 +74,9 @@ window.WTW_GAME_CATALOG = [
         uploadDate:'2026-09-07T07:20:13-07:00',
         description:'Follow the guardians in The Greenwood Way through forest battles, encounters with sea creatures, snowy peaks, and conversations around the campfire.'
       },
-      {id:'FMc9mh3uJ_U',title:'Battles',poster:'media/greenwood-battles.jpg',short:true}
+      {id:'FMc9mh3uJ_U',title:'Battles',poster:'media/greenwood-battles.jpg',short:true},
+      {src:'media/kit-2026-12/greenwood-way/gw-04-wisp-light.mp4',title:'Wisp Light',poster:'media/kit-2026-12/greenwood-way/gw-04-wisp-light.jpg',short:true},
+      {src:'media/kit-2026-12/greenwood-way/gw-03-under-the-old-oak.mp4',title:'Under the Old Oak',poster:'media/kit-2026-12/greenwood-way/gw-03-under-the-old-oak.jpg',short:true}
     ],
     privacy: 'greenwood-privacy.html'
   },
@@ -99,12 +101,15 @@ window.WTW_GAME_CATALOG = [
       'One $1.99 purchase removes ads for good and unlocks offline play.'
     ],
     screenshots: [
-      {src:'img/reef_shot_board.jpg',caption:'Guide the current'},
-      {src:'img/reef_shot_complete.jpg',caption:'A little life returns'},
-      {src:'img/reef_shot_map.jpg',caption:'Your little reef'}
+      {src:'media/kit-2026-12/reef-currents/img-01-begin-your-reef.jpg',caption:'Begin your reef'},
+      {src:'media/kit-2026-12/reef-currents/img-02-a-little-current.jpg',caption:'A little current'},
+      {src:'media/kit-2026-12/reef-currents/img-03-a-little-life-returns.jpg',caption:'A little life returns'},
+      {src:'media/kit-2026-12/reef-currents/img-04-around-the-bend.jpg',caption:'Around the bend'},
+      {src:'media/kit-2026-12/reef-currents/img-05-a-ribbon-of-sunlight.jpg',caption:'A ribbon of sunlight'}
     ],
     videos: [
-      {src:'media/game-catalog/reef-currents-gameplay.mp4',title:'The first two boards',poster:'media/game-catalog/reef-currents-gameplay.jpg',short:true}
+      {src:'media/kit-2026-12/reef-currents/rc-04-a-little-current.mp4',title:'The first board',poster:'media/kit-2026-12/reef-currents/rc-04-a-little-current.jpg',short:true},
+      {src:'media/kit-2026-12/reef-currents/rc-06-a-ribbon-of-sunlight.mp4',title:'A ribbon of sunlight',poster:'media/kit-2026-12/reef-currents/rc-06-a-ribbon-of-sunlight.jpg',short:true}
     ],
     privacy: 'reef-currents-privacy.html'
   },
@@ -129,14 +134,16 @@ window.WTW_GAME_CATALOG = [
       'A spooky mystery for teens and up. Quiet more often than loud.'
     ],
     screenshots: [
-      {src:'img/lr_shot_kitchen.jpg',caption:'The kitchen, after dark'},
-      {src:'img/lr_shot_hall.jpg',caption:'The stair hall'},
-      {src:'img/lr_shot_lounge.jpg',caption:'The sitting room'},
-      {src:'img/lr_shot_study.jpg',caption:'A study nobody uses'},
-      {src:'img/lr_shot_garage.jpg',caption:'The garage'}
+      {src:'media/kit-2026-12/last-residents/img-01-holloway-house.jpg',caption:'Holloway House'},
+      {src:'media/kit-2026-12/last-residents/img-02-the-kitchen.jpg',caption:'The kitchen'},
+      {src:'media/kit-2026-12/last-residents/img-03-the-third-stair.jpg',caption:'The Third Stair'},
+      {src:'media/kit-2026-12/last-residents/img-04-the-sitting-room.jpg',caption:'The sitting room'},
+      {src:'media/kit-2026-12/last-residents/img-05-the-stair-hall.jpg',caption:'The stair hall'}
     ],
     videos: [
-      {src:'media/game-catalog/last-residents-gameplay.mp4',title:'Inside the house',poster:'media/game-catalog/last-residents-gameplay.jpg'}
+      {src:'media/game-catalog/last-residents-gameplay.mp4',title:'Inside the house',poster:'media/game-catalog/last-residents-gameplay.jpg'},
+      {src:'media/kit-2026-12/last-residents/lr-03-the-third-stair.mp4',title:'The Third Stair',poster:'media/kit-2026-12/last-residents/lr-03-the-third-stair.jpg'},
+      {src:'media/kit-2026-12/last-residents/lr-04-a-house-that-remembers.mp4',title:'A house that remembers',poster:'media/kit-2026-12/last-residents/lr-04-a-house-that-remembers.jpg'}
     ],
     privacy: 'last-residents-privacy.html'
   },
@@ -144,6 +151,7 @@ window.WTW_GAME_CATALOG = [
     id: 'wickhold', title: 'Wickhold', genre: 'Survival roguelike', status: 'available', ios: 'available', appStore: 'https://apps.apple.com/us/app/wickhold/id6829960788', appStorePrice: '$1.99 on the App Store',
     accent: '#e8b04a', price: '$1.99', priceNote: 'One-time purchase · No ads',
     store: 'https://play.google.com/store/apps/details?id=net.whaletailworks.wickhold',
+    pixelpicked: {id: '5n9EcVRPTXZ', url: 'https://pixelpicked.com/game/5n9EcVRPTXZ/wickhold'},
     summary: 'Keep the wick burning. Scavenge the ruins, rescue survivors, and reach the next safehouse before the lamps go out.',
     cover: 'media/wickhold/wickhold-feature-1024x500.png', containCover: true,
     coverAlt: 'Wickhold — a brass lantern glowing in a dark blue ruin',
@@ -159,12 +167,18 @@ window.WTW_GAME_CATALOG = [
       'Co-op, Versus and Ghost Race for two to four players, with invitation codes.'
     ],
     screenshots: [
-      {src:'media/wickhold/wickhold-iphone-shot-1.jpg',caption:'The Blackwater Tunnels, at night'},
-      {src:'media/wickhold/wickhold-iphone-shot-2.jpg',caption:'Restore the relay, hold the line'},
-      {src:'media/wickhold/wickhold-iphone-shot-3.jpg',caption:'A relay in the dark'}
+      {src:'media/kit-2026-12/wickhold/v12-01-the-mauler.jpg',caption:'Gatekeeper: the Mauler'},
+      {src:'media/kit-2026-12/wickhold/v12-02-the-siren.jpg',caption:'The Siren in the Drowned Quarter'},
+      {src:'media/kit-2026-12/wickhold/v12-03-plague-flood.jpg',caption:'Plague flood: find dry ground'},
+      {src:'media/kit-2026-12/wickhold/v12-04-enraged.jpg',caption:'Enraged: the Plague Brute'},
+      {src:'media/kit-2026-12/wickhold/v12-05-the-fire-wall.jpg',caption:'The Cinder: run through the gap'},
+      {src:'media/kit-2026-12/wickhold/v12-06-make-it-count.jpg',caption:'Make it count'}
     ],
     videos: [
-      {src:'media/wickhold/wickhold-gameplay-iphone-web.mp4',title:'Gameplay in the ruins',poster:'media/wickhold/wickhold-gameplay-iphone-poster.jpg',short:true}
+      {src:'media/kit-2026-12/wickhold/wk-16-meet-the-bosses.mp4',title:'Meet the bosses',poster:'media/kit-2026-12/wickhold/wk-16-meet-the-bosses.jpg',short:true},
+      {src:'media/kit-2026-12/wickhold/wk-11-the-mauler.mp4',title:'Gatekeeper: the Mauler',poster:'media/kit-2026-12/wickhold/wk-11-the-mauler.jpg',short:true},
+      {src:'media/kit-2026-12/wickhold/wk-10-the-plague-brute.mp4',title:'Gatekeeper: the Plague Brute',poster:'media/kit-2026-12/wickhold/wk-10-the-plague-brute.jpg',short:true},
+      {src:'media/kit-2026-12/wickhold/wk-13-the-cinder.mp4',title:'Gatekeeper: the Cinder',poster:'media/kit-2026-12/wickhold/wk-13-the-cinder.jpg',short:true}
     ],
     privacy: 'wickhold-privacy.html'
   },
