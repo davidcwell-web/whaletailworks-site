@@ -153,8 +153,8 @@ window.WTW_GAME_CATALOG = [
     store: 'https://play.google.com/store/apps/details?id=net.whaletailworks.wickhold',
     pixelpicked: {id: '5n9EcVRPTXZ', url: 'https://pixelpicked.com/game/5n9EcVRPTXZ/wickhold'},
     summary: 'Keep the wick burning. Scavenge the ruins, rescue survivors, and reach the next safehouse before the lamps go out.',
-    cover: 'media/wickhold/wickhold-feature-1024x500.png', containCover: true,
-    coverAlt: 'Wickhold — a brass lantern glowing in a dark blue ruin',
+    cover: 'media/wickhold/wickhold-storefront-1024x500.jpg', containCover: true,
+    coverAlt: 'Wickhold: a hooded survivor holds up a lantern in a dark street while the dead climb out of the windows',
     paragraphs: [
       'The ruins are dark, the zombies are patient, and the only light left is the one you carry. Wickhold is a portrait survival roguelike: scavenge the district, rescue survivors, and reach the next safehouse before the lamps go out.',
       'Play alone, or bring up to three friends. Co-op Expedition has two to four survivors sharing one street and one set of supplies. Versus Streets gives equal starts on separate streets, where spending scrap sends hordes at your rivals. Ghost Race starts everyone from the same seed: reach three destinations in twenty minutes and compare routes and times.',
