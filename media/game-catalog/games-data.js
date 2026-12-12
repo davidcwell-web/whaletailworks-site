@@ -183,8 +183,9 @@ window.WTW_GAME_CATALOG = [
     privacy: 'wickhold-privacy.html'
   },
   {
-    id: 'tidebreak', title: 'Tidebreak: Fishing Voyage', genre: 'Story fishing adventure', status: 'coming-soon', ios: 'coming-soon',
+    id: 'tidebreak', title: 'Tidebreak: Fishing Voyage', genre: 'Story fishing adventure', status: 'available', ios: 'available', appStore: 'https://apps.apple.com/us/app/tidebreak-fishing-voyage/id6843770705', appStorePrice: '$1.99 on the App Store',
     accent: '#f4dfb5', price: '$1.99', priceNote: 'One-time purchase · No ads',
+    store: 'https://play.google.com/store/apps/details?id=net.whaletailworks.tidebreak',
     summary: 'Every generation, the sea is owed one great fish. Choose a captain, work the rods, and bring home the Tithe.',
     cover: 'media/tidebreak/tidebreak-cover-1200x900.jpg',
     coverAlt: 'Tidebreak: Fishing Voyage — a trawler at sunset sails toward the Tithe, a great fish rising from the sea',
