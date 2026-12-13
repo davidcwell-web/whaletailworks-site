@@ -29,9 +29,9 @@ window.WTW_GAME_CATALOG = [
     ],
     videos: [
       {
-        id:'CyElBPor1bs', title:'Gameplay trailer', poster:'img/xeno_shot_hull.jpg',
-        uploadDate:'2026-09-07T07:50:35-07:00',
-        description:'XENODEX gameplay shows first contact with an alien species, a base defense mission, and a run across the hull of an alien capital ship.'
+        id:'7ZcAOlbHIuE', title:'Official trailer', poster:'media/game-catalog/xenodex-alien-trailer.jpg',
+        uploadDate:'2026-12-13T12:05:26-08:00',
+        description:'An alien explains XENODEX: signals on the globe, abduction rescues, fleet battles, species files, and the base, agents and ships behind it.'
       },
       {id:'8JpWppoVjAU',title:'Hull Run',poster:'media/game-catalog/xenodex-hull-run-short.jpg',short:true},
       {id:'aYksZG8_XV4',title:'Base Defense',poster:'media/game-catalog/xenodex-base-defense-short.jpg',short:true},
