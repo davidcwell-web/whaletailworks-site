@@ -42,6 +42,10 @@ playback on the deployed HTTPS site.
 
 ## Artwork and font source records
 
+- `../fonts/`: Space Grotesk and JetBrains Mono (latin, latin-ext), self-hosted since
+  2026-12-12 in place of Google Fonts. SIL Open Font License texts are beside them.
+
+
 - `greenwood-cover.webp`: size/format conversion of the previously approved
   Greenwood store refresh `play_feature_1024x500.png`, based on the selected
   carved emerald banner. Existing source records remain in the Greenwood project.
