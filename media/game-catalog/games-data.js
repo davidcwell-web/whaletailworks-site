@@ -175,6 +175,11 @@ window.WTW_GAME_CATALOG = [
       {src:'media/kit-2026-12/wickhold/v12-06-make-it-count.jpg',caption:'Make it count'}
     ],
     videos: [
+      {
+        id:'T1p2ez5GCvI', title:'Official trailer', poster:'media/game-catalog/wickhold-zombie-trailer.jpg',
+        uploadDate:'2026-12-13T14:30:55-08:00',
+        description:'Four of the dead explain Wickhold: two relays to restart, ward candles that hold them back, survivors to rescue, and the Mauler waiting at the safehouse.'
+      },
       {src:'media/kit-2026-12/wickhold/wk-16-meet-the-bosses.mp4',title:'Meet the bosses',poster:'media/kit-2026-12/wickhold/wk-16-meet-the-bosses.jpg',short:true},
       {src:'media/kit-2026-12/wickhold/wk-11-the-mauler.mp4',title:'Gatekeeper: the Mauler',poster:'media/kit-2026-12/wickhold/wk-11-the-mauler.jpg',short:true},
       {src:'media/kit-2026-12/wickhold/wk-10-the-plague-brute.mp4',title:'Gatekeeper: the Plague Brute',poster:'media/kit-2026-12/wickhold/wk-10-the-plague-brute.jpg',short:true},
