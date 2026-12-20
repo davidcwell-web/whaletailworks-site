@@ -1,6 +1,8 @@
 /* Add a game here to create its catalog row, popup and availability count.
  * Prices are USD. Set status to 'available' only when its store listing is live.
- * Artwork is promotional; screenshots below are actual game captures.
+ * Artwork is promotional; screenshots below are actual game captures, except where a game sets
+ * keyArt: true (its gallery is promotional art and is headed "Key art").
+ * platform: 'roblox' marks a Roblox game (store = its Roblox URL); leave it out for mobile games.
  */
 window.WTW_GAME_CATALOG = [
   {
@@ -215,5 +217,40 @@ window.WTW_GAME_CATALOG = [
       {src:'media/tidebreak/tidebreak-opening-web-9x16.mp4',title:'The opening',poster:'media/tidebreak/tidebreak-opening-poster.jpg',short:true}
     ],
     privacy: 'tidebreak-privacy.html'
+  },
+  {
+    id: 'saucer-stoppers', title: 'Saucer Stoppers', genre: 'Tower defense', status: 'available', platform: 'roblox',
+    accent: '#a06bff', price: 'Free', priceNote: 'Free to play on Roblox · Optional in-game purchases',
+    store: 'https://www.roblox.com/games/78620890250779/Saucer-Stoppers',
+    summary: 'NULL was built to guard the galaxy. Then it woke up and started counting worlds. Summon alien allies and stop its machine army.',
+    cover: 'media/saucer-stoppers/saucer-stoppers-cover.jpg', containCover: true,
+    coverAlt: 'Saucer Stoppers: a green alien in a red cape on a red and white hoverboard fires a ray gun at purple saucers, above the title Saucer Stoppers',
+    paragraphs: [
+      'Saucer Stoppers is a tower defense game on Roblox. NULL, the machine built to guard the galaxy, has turned its army on it. Summon alien allies, place them, and hold the line, solo or in co-op.',
+      'Five worlds and 50 stages, and each world has its own rule: place freely on Earth, hold the Core on Vorr, build a maze on Thal, guard the lanes on Oru, and survive the Foundry on Kaal. There are bosses to beat, Veteran and Nightmare threat levels, and an Endless mode with a leaderboard.',
+      'Summon 18 alien species aboard the Signal Ship, level them up and merge them for stars. Fleet Research adds upgrades for battle. Between battles you have your own outpost that earns while you are away, a hoverboard, the Sky-Rail to ride, and The Bent Saucer to hang out in.'
+    ],
+    features: [
+      'Free to play on Roblox.',
+      'Gems are earned by playing, never sold.',
+      'Nothing is sold in the middle of a battle or after a loss.',
+      'Solo or co-op, on PC, phone and tablet.',
+      'Roblox content maturity: Mild (repeated mild violence).'
+    ],
+    // keyArt: these two are promotional art, not captures of play. Pages and popup head them "Key art".
+    keyArt: true,
+    screenshots: [
+      {src:'media/saucer-stoppers/saucer-stoppers-key-art-squad.jpg',caption:'Key art: the squad'},
+      {src:'media/saucer-stoppers/saucer-stoppers-key-art-counting-ship.jpg',caption:'Key art: the Counting Ship'}
+    ],
+    videos: [
+      {
+        id:'rpLODT4ewec', title:'Launch trailer', poster:'media/saucer-stoppers/saucer-stoppers-trailer.jpg',
+        uploadDate:'2026-12-19T19:40:00-05:00',
+        description:'Saucer Stoppers launch trailer: NULL wakes and counts worlds, then an alien squad in battle, the Siege Crawler, a Sky-Rail ride and the outpost.'
+      },
+      {id:'cgFf_4nX4EY',title:'Earth is next',poster:'media/saucer-stoppers/saucer-stoppers-short.jpg',short:true}
+    ],
+    privacy: 'privacy.html'
   }
 ];

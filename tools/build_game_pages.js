@@ -50,11 +50,17 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const abs = (rel) => SITE + '/' + rel.replace(/^\/+/, '');
 const up = (rel) => '../' + rel; // pages live one folder down
 const priceNumber = (p) => (/free/i.test(p) ? '0' : (String(p).match(/[\d.]+/) || ['0'])[0]);
+// platform: 'roblox' marks a game played on Roblox. Anything else is a mobile game (Google Play, App Store).
+const roblox = (g) => g.platform === 'roblox';
 const firstSentence = (s) => (s.match(/^.*?[.!?](\s|$)/) || [s])[0].trim();
 
 function description(g) {
   // Summary + platforms + price, kept near 155 characters. Built only from fields in games-data.js.
   // Each store gets its own price, because they can differ (Reef Currents: free on Play, $0.99 on iOS).
+  if (roblox(g)) {
+    const r = `${g.summary} ${g.genre} on Roblox. Free to play.`;
+    return r.length > 160 ? `${g.summary} Free to play on Roblox.` : r;
+  }
   const play = /free/i.test(g.price) ? 'Free on Google Play' : `${g.price} on Google Play`;
   const apple = g.ios === 'available' ? (g.appStorePrice || `${g.price} on the App Store`) : '';
   const where = apple ? (apple.startsWith(g.price + ' ') ? `${g.price} on Google Play and the App Store` : `${play}, ${apple}`) : play;
@@ -66,7 +72,7 @@ function description(g) {
 function jsonLd(g) {
   const offers = [{
     '@type': 'Offer', price: priceNumber(g.price), priceCurrency: 'USD',
-    availability: 'https://schema.org/InStock', url: g.store, category: 'Google Play',
+    availability: 'https://schema.org/InStock', url: g.store, category: roblox(g) ? 'Roblox' : 'Google Play',
   }];
   if (g.ios === 'available' && g.appStore) {
     offers.push({
@@ -91,7 +97,14 @@ function jsonLd(g) {
     author: { '@id': `${SITE}/#org` },
     offers,
   };
-  if (g.screenshots?.length) game.screenshot = g.screenshots.map((s) => abs(s.src));
+  // A Roblox game is a VideoGame only: not a mobile application, and no operating system of its own.
+  if (roblox(g)) {
+    game['@type'] = 'VideoGame';
+    game.gamePlatform = ['Roblox'];
+    delete game.operatingSystem;
+  }
+  // keyArt: the gallery holds promotional art, not captures of play, so it is not offered as "screenshot".
+  if (g.screenshots?.length && !g.keyArt) game.screenshot = g.screenshots.map((s) => abs(s.src));
   const yt = (g.videos || []).find((v) => v.id);
   if (yt) {
     if (!yt.uploadDate || !yt.description) {
@@ -139,19 +152,22 @@ function videoBlock(v, g) {
 
 function page(g) {
   const desc = description(g);
-  const title = `${g.title} - ${g.genre} for Android${g.ios === 'available' ? ' and iOS' : ''} | Whale Tail Works`;
-  const buttons = [`<a class="store" href="${esc(g.store)}" rel="noopener">Get it on Google Play <span>${esc(g.price)}</span></a>`];
-  if (g.ios === 'available' && g.appStore) buttons.push(`<a class="store" href="${esc(g.appStore)}" rel="noopener">Download on the App Store <span>${esc((g.appStorePrice || g.price).replace(/ on the App Store$/, ''))}</span></a>`);
+  const title = roblox(g) ? `${g.title} - ${g.genre} on Roblox | Whale Tail Works`
+    : `${g.title} - ${g.genre} for Android${g.ios === 'available' ? ' and iOS' : ''} | Whale Tail Works`;
+  const buttons = [roblox(g) ? `<a class="store" href="${esc(g.store)}" rel="noopener">Play free on Roblox</a>`
+    : `<a class="store" href="${esc(g.store)}" rel="noopener">Get it on Google Play <span>${esc(g.price)}</span></a>`];
+  if (roblox(g)) { /* one button: Roblox is the only place to play it */ }
+  else if (g.ios === 'available' && g.appStore) buttons.push(`<a class="store" href="${esc(g.appStore)}" rel="noopener">Download on the App Store <span>${esc((g.appStorePrice || g.price).replace(/ on the App Store$/, ''))}</span></a>`);
   else if (g.ios === 'coming-soon') buttons.push('<span class="soon">iOS: coming soon</span>');
   const facts = [
     ['Genre', g.genre],
-    ['Platforms', g.ios === 'available' ? 'Android (Google Play), iOS (App Store)' : 'Android (Google Play)' + (g.ios === 'coming-soon' ? '; iOS coming soon' : '')],
-    ['Price', `${g.price} on Google Play${g.ios === 'available' && g.appStorePrice ? '; ' + g.appStorePrice : ''}`],
+    ['Platforms', roblox(g) ? 'Roblox (PC, phone, tablet)' : g.ios === 'available' ? 'Android (Google Play), iOS (App Store)' : 'Android (Google Play)' + (g.ios === 'coming-soon' ? '; iOS coming soon' : '')],
+    ['Price', roblox(g) ? 'Free to play' : `${g.price} on Google Play${g.ios === 'available' && g.appStorePrice ? '; ' + g.appStorePrice : ''}`],
     ['Purchase', g.priceNote],
     ['Developer', 'Whale Tail Works LLC, a one-person studio in South Carolina'],
   ];
   const heroes = g.heroes?.length ? `<section><h2>The heroes</h2><ul class="heroes">${g.heroes.map((h) => `<li>${img(h.src, h.name, '', true)}<span>${esc(h.name)}</span></li>`).join('')}</ul></section>` : '';
-  const shots = g.screenshots?.length ? `<section><h2>Screenshots</h2><div class="shots">${g.screenshots.map((s) => `<figure>${img(s.src, `${g.title}: ${s.caption}`, '', true)}<figcaption>${esc(s.caption)}</figcaption></figure>`).join('')}</div></section>` : '';
+  const shots = g.screenshots?.length ? `<section><h2>${g.keyArt ? 'Key art' : 'Screenshots'}</h2><div class="shots">${g.screenshots.map((s) => `<figure>${img(s.src, `${g.title}: ${s.caption}`, '', true)}<figcaption>${esc(s.caption)}</figcaption></figure>`).join('')}</div></section>` : '';
   const vids = g.videos?.length ? `<section><h2>Videos</h2><div class="videos">${g.videos.map((v) => videoBlock(v, g)).join('')}</div></section>` : '';
   const others = games.filter((o) => o.id !== g.id).map((o) => `<li><a href="../${o.id}/">${esc(o.title)}</a> <span>${esc(o.genre)}</span></li>`).join('');
   return `<!DOCTYPE html>
@@ -189,7 +205,7 @@ ${jsonLd(g)}
 <h1>${esc(g.title)}</h1>
 <p class="summary">${esc(g.summary)}</p>
 <div class="buttons">${buttons.join('')}</div>
-<p class="note">${esc(g.priceNote)}. Prices in USD; local store prices may vary.</p>
+<p class="note">${esc(g.priceNote)}.${roblox(g) ? '' : ' Prices in USD; local store prices may vary.'}</p>
 </div>
 </section>
 <section><h2>About the game</h2>${(g.paragraphs || []).map((p) => `<p>${esc(p)}</p>`).join('')}</section>
@@ -201,7 +217,7 @@ ${vids}
 <section><h2>More from Whale Tail Works</h2><ul class="more">${others}</ul></section>
 ${g.pixelpicked ? `<p class="listed"><a href="${esc(g.pixelpicked.url)}" target="_blank" rel="noopener"><img src="https://api.pixelpicked.com/api/badges/${esc(g.pixelpicked.id)}/live.png?theme=dark" width="250" height="54" alt="Approved on PixelPicked" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a></p>` : ''}
 </main>
-<footer><p><a href="../${esc(g.privacy)}">${esc(g.title)} privacy policy</a> · <a href="mailto:support@whaletailworks.net">support@whaletailworks.net</a> · <a href="../">whaletailworks.net</a></p><p>© Whale Tail Works LLC</p></footer>
+<footer><p><a href="../${esc(g.privacy)}">${roblox(g) ? 'Whale Tail Works' : esc(g.title)} privacy policy</a> · <a href="mailto:support@whaletailworks.net">support@whaletailworks.net</a> · <a href="../">whaletailworks.net</a></p><p>© Whale Tail Works LLC</p></footer>
 </body>
 </html>
 `;
@@ -225,6 +241,8 @@ const NOSCRIPT_END = '<!-- GAMES-NOSCRIPT:END -->';
 
 function noscriptList() {
   const items = games.map((g) => {
+    // Roblox: one link, worded by the purchase note ("Free to play on Roblox ...").
+    if (roblox(g)) return `<li><a href="${g.id}/">${esc(g.title)}</a> — ${esc(g.genre)}. ${esc(g.summary)} <a href="${esc(g.store)}">${esc(g.priceNote)}</a>.</li>`;
     const free = /free/i.test(g.price);
     // A free game's purchase note describes the Google Play build, so it stays next to that link.
     const play = free ? `Free on Google Play (${g.priceNote})` : `${g.price} USD on Google Play`;
