@@ -22,6 +22,11 @@ Edit `media/game-catalog/games-data.js`. Add one object to the array with:
   site (`{src, title, poster, short}`); it plays in place and contacts nothing else.
 - Optional `preview: {src, poster}` for a local muted gameplay loop.
 - Optional `heroes: [{src, name}]` for a character gallery.
+- Optional `platform: 'roblox'` for a Roblox game: `store` is its Roblox URL, the
+  button reads "Play free on Roblox", and no Google Play or App Store wording is
+  written. Leave it out for mobile games.
+- Optional `keyArt: true` when the `screenshots` are promotional art, not captures
+  of play: the gallery is headed "Key art" and left out of the page's schema.
 
 Rows, popups and availability counts are generated from this one array. No build
 step is needed. When changing these files, update their cache version in the
