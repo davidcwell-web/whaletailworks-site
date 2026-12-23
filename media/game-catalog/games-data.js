@@ -245,11 +245,11 @@ window.WTW_GAME_CATALOG = [
     ],
     videos: [
       {
-        id:'rpLODT4ewec', title:'Launch trailer', poster:'media/saucer-stoppers/saucer-stoppers-trailer.jpg',
-        uploadDate:'2026-12-19T19:40:00-05:00',
-        description:'Saucer Stoppers launch trailer: NULL wakes and counts worlds, then an alien squad in battle, the Siege Crawler, a Sky-Rail ride and the outpost.'
+        id:'xTYheq4YGlA', title:'Gameplay trailer', poster:'media/saucer-stoppers/saucer-stoppers-gameplay-trailer.jpg',
+        uploadDate:'2026-12-23T16:55:00-05:00',
+        description:'Saucer Stoppers gameplay trailer: NULL descends, an alien squad faces a saucer fleet, battles on five worlds, the Siege Crawler, a Sky-Rail ride and the outpost.'
       },
-      {id:'cgFf_4nX4EY',title:'Earth is next',poster:'media/saucer-stoppers/saucer-stoppers-short.jpg',short:true}
+      {id:'5jwxZoQUzs4',title:'Now it wants Earth',poster:'media/saucer-stoppers/saucer-stoppers-gameplay-short.jpg',short:true}
     ],
     privacy: 'privacy.html'
   }
