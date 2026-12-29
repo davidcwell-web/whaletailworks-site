@@ -224,7 +224,7 @@ window.WTW_GAME_CATALOG = [
     store: 'https://www.roblox.com/games/78620890250779/Saucer-Stoppers',
     summary: 'NULL was built to guard the galaxy. Then it woke up and started counting worlds. Summon alien allies and stop its machine army.',
     cover: 'media/saucer-stoppers/saucer-stoppers-cover.jpg', containCover: true,
-    coverAlt: 'Saucer Stoppers: a green alien in a red cape on a red and white hoverboard fires a ray gun at purple saucers, above the title Saucer Stoppers',
+    coverAlt: 'Saucer Stoppers: a grey alien in a red cape crouches on a red hoverboard under a full moon, with silver saucers behind, above the title Saucer Stoppers',
     paragraphs: [
       'Saucer Stoppers is a tower defense game on Roblox. NULL, the machine built to guard the galaxy, has turned its army on it. Summon alien allies, place them, and hold the line, solo or in co-op.',
       'Five worlds and 50 stages, and each world has its own rule: place freely on Earth, hold the Core on Vorr, build a maze on Thal, guard the lanes on Oru, and survive the Foundry on Kaal. There are bosses to beat, Veteran and Nightmare threat levels, and an Endless mode with a leaderboard.',
